@@ -46,6 +46,6 @@ jobs:
     name: markdown
     runs-on: ubuntu-latest
     steps:
-      - uses: DavidAnson/markdownlint-cli2-action@v25.0.0
+      - uses: DavidAnson/markdownlint-cli2-action@v25.1.0
         with:
           globs: '**/*.md'
